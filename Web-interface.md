@@ -4,5 +4,5 @@ The main purpose of the web interface should be for read-only access.
 
 Only the adminUser user is created by default. It is suggested to add the following users:
 1. readOnlyUser (role "READ ONLY")
-2. user (role "EDIT")
-3. powerUser (role "DELETE")
+1. user (role "EDIT")
+1. powerUser (role "DELETE")
