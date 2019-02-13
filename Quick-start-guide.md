@@ -1,4 +1,4 @@
-The first think you have to do after downloading the latest SAMADhi release is to set the default connection details in SAMADhi.py. Edit the file to set the login, password and database server as indicated by the system administrators. In CP3, a central database is accessible on ingrid.
+The first think you have to do after downloading the latest SAMADhi release is to set the default connection details in ~/.samadhi as described in <https://github.com/cp3-llbb/SAMADhi/wiki/Installation>. Edit the file to set the login, password and database server as indicated by the system administrators. In CP3, a central database is accessible on ingrid.
 
 Once done, you can start populating/interrogating the database.
 
